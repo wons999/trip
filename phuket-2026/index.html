@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; frame-src 'self' about:; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#315f4f"><title>2026 푸켓</title>
+<style>
+:root{color-scheme:light;--paper:#f7f6f0;--ink:#263e34;--muted:#6b7b70;--green:#315f4f;--line:#dce3d9}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo',sans-serif;line-height:1.6}.lock{min-height:100svh;display:grid;place-items:center;padding:24px;background:radial-gradient(ellipse at 50% 0,#dce8d9,transparent 64%)}.card{width:min(100%,420px);padding:38px 30px 28px;background:#fffefa;border:1px solid var(--line);border-radius:24px;box-shadow:0 22px 70px #263e3410}.mark{width:64px;height:64px;display:grid;place-items:center;background:#e7eee2;border-radius:50%;font:30px Georgia,serif;color:var(--green);margin:auto}.eyebrow{text-align:center;font-size:10px;letter-spacing:.18em;color:var(--muted);margin:24px 0 8px}h1{text-align:center;font-size:29px;letter-spacing:-.05em;font-weight:600;margin:0}p{text-align:center;font-size:14px;color:var(--muted);margin:12px 0}.brand{font-family:Georgia,serif;font-size:18px}label{font-size:13px;display:block;margin:24px 0 7px}input,button{font:inherit;width:100%;border-radius:10px;padding:13px 14px;min-height:48px}input{border:1px solid var(--line);background:transparent;color:var(--ink);font-size:16px}input:focus-visible{outline:2px solid var(--green);outline-offset:2px}button{margin-top:12px;border:0;background:var(--green);color:white;font-weight:600;cursor:pointer}button:disabled{opacity:.65;cursor:wait}.status{min-height:25px;color:#a1463d;font-size:13px;margin-bottom:0}.note{font-size:12px;margin-top:20px}.foot{text-align:center;font-size:10px;letter-spacing:.1em;margin-top:24px;color:var(--muted)}iframe{width:100%;height:100dvh;height:100svh;border:0;display:block;background:var(--paper)}[hidden]{display:none!important}@media(max-width:360px){.lock{padding:15px}.card{padding:30px 21px}h1{font-size:26px}}@media(prefers-color-scheme:dark){:root{color-scheme:dark;--paper:#19221e;--ink:#e1e9e0;--muted:#afc2b5;--green:#b6d2bd;--line:#3c4e42}.lock{background:radial-gradient(ellipse at 50% 0,#334e3c,transparent 64%)}.card{background:#212e27}.mark{background:#33483a}button{color:#1d2c22}.status{color:#eda49a}}
+</style></head><body>
+<section class="lock" id="lock-screen"><div class="card"><div class="mark" aria-hidden="true">旅</div><h1>2026 푸켓</h1><p>푸켓 여행 계획을 열려면 비밀번호를 입력하세요.</p><form id="unlock-form"><label for="password">공유받은 비밀번호</label><input id="password" name="password" type="password" inputmode="numeric" autocomplete="off" required placeholder="비밀번호를 입력하세요"><button id="unlock-button" type="submit">여행 계획 열기 →</button><p class="status" id="status" role="status" aria-live="polite"></p></form><p class="note">비밀번호는 기기 안에서만 사용합니다.<br>새로고침하거나 다시 잠그면 다시 입력해야 해요.</p></div></section>
+<iframe id="viewer" title="푸켓 여행 계획" sandbox="allow-scripts allow-same-origin allow-downloads allow-popups allow-popups-to-escape-sandbox" referrerpolicy="no-referrer" hidden></iframe>
+<noscript><p>여행 계획을 열려면 브라우저에서 JavaScript를 허용해 주세요.</p></noscript>
+<script id="encrypted" type="application/json">{"format":1,"compression":"gzip","kdf":"PBKDF2-SHA-256","iterations":1000000,"salt":"/35eKPhA25ymeNSykMqq9w==","iv":"ZXoHoRcCcotuvld6","cipher":"Eic0504ok4niADh6obMQuR/li8n0v7V9T7GdJEVyEQztmZuz3czQ94E7EP/rrpfnxapInU8bSox+/49tELm9C1gq5oWqdADt/UFind1GM+oumJjYzE5FX/rV5JVIkPgvwOIpQXRmsLi6mtFIuNL6WP6zPOh4uMPA93z8vXlWXIu4Hk8FyBruS/1VmHDZCKSVT/E8tKdEChG0Ns3I7CZqmFzZUZbuERVA05c4Hne7mMf1cdxroP46jyx7aeQPvPHuZthnbRjjM7O7cX6pjmKgrnVfic+HiVdmk4Z1w45V9ILHnTFlVQkosnYwg1nKIOskQ8tFL4Tu9UpRqV2GCNmWRNEUzfrAzxXjTW/hyeL27xpNOIQ+VY3KlIPB5EaDpqkKnPZ3YrS9C75KamMGDJcAXoFwBuN44o+EOWI+T5qOEHE8U15iZXExlWTDWIQHr3H58cvRaH0q3RSrDvNT86WEb+Cox5SRuCEwC1d2Bu6d/0Wl13cwx4iKnp+Sv0JAmheRHcf8Vzdy9wz8rHKNl9sYdqwTkt30Tz4fdFsybLOdcwcOhqzI3Y186AsEYcx1L+mVi2oYgiY4UYWDpiE1MR51M8ZROBo3iPbsRT0rNcRSdZE40gy7SCr3SVCXnaF5Jr/pTbPu3+u+SVCutQIWoanBi/1Wg80O6ohWWrL9Mq7MuQOdg+bqSEkmI1nWQrfjNzTw8BB81Fjui1hK8C6UkIx09/J8hC1pQZZkXLmHvtVmLsAewU8oZIO1Ksv3o6CzDa8CuQPhS9mtqqi/DiTeB3ZflxEUZwXbLgc9Jd4Ib0xZUlBwXnlSWdj07cV5S2PkTRDVCjD+MqSWc/2C+Vxunok4qbErbsgWYeLHAGc8jic720v6UP/wMezKvjwCYSFiCtBW4ojRgypeahJZWi6GCn3/nBOCv8lECG2N90QDBzbThlHatODBss2imUHCJTaKCrYzWZM2nioczTKugB3KqLBx3uiYB0J+K7WHX2BPC2SvB0NzsdbM9Ljsdh4XvgOcwhJVmgmUVyRFvtIpZPyvqUhhRCbrEow3UsyyEeoVML1gSOt9eOqzg3vOt4Ej6s7SFOXBQN9rHBGGJFliZpZCOrER6dv1nahdzcBwnCramXycn25o9QMuxVh+eTBgRzmPpE986IbfXOwVxH6mVNFs5+so+OPQo3D7nk+VUZn7QJozIlUYMjOe6taLCCWJy6JPOKCTewwky3J+9kBDnfm4OuFpT6PMjX87JOg9b2i4sXw4/vvvZ0XjbF8fEDZjhsyvW7LY/xNJtb54Dw4T9P/EwA5x6O665Ph03DK+UIgnDiVha7b3pGsZGw9eoZorLeMPX/6ZEV7Xd9DvtwVuKZLdxCP+XqA2nwdIppuJBnK6gNR56AP9A3TxqeG0zoxqRDkXPYtnYHJB0choQr87pP2rsvr3HlAt4AvKJbhFdFNM7paibs5x1QTl6pnfvaFgnnnE8ns9EBLLoJ0qdxvh+zIlh5CncWaNI4t7K+J2z40wVTF/mq1XMVOysGkWA8wT2uvXyts+0U+YSbqJAXltfUleU+tKmhtoa+B/loKJWJYcCC4yLX1XSM827PBXvGGFUxxbXJwLOGHzU3hcTw02MhkvMaChVEY8exSR/jludTFGA1JbUCtyxdOa2O1eqcISCUnjWBpeus7YQi7+YFr+4PMNlW4GWrvUfo7IkpU2a4A224uRuAng68EHSr5yW7/Gw2HOIMocC+sXqaMAiB1MA4mYHC/6VObDXoW+y9HmqwLJMbcA9/JxXseeG34VSLlukVK3rJX/A4zSvef2Mrv72q9KBwS/WfZhsHRnhhsdI+nFrhESWmjh2jrtHqWJ653up/l9YPuBYg5etemyej5qC6CMdvg6ONoaJO+YLGyev3mXR19t/0fe+jH78tKmNCDW++j+u6UULo6DoEUOvcgop/CjujxSzTPuk/s9Z8MBDrYAVBWfdFA+SqwTBVjkNlqt8cE="}</script>
+<script>
+(()=>{
+ const $=id=>document.getElementById(id),frame=$('viewer'),payload=JSON.parse($('encrypted').textContent);
+ const b64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+ let generation=0,opened=false;
+ function lock(){
+  generation++;opened=false;frame.hidden=true;frame.removeAttribute('srcdoc');frame.src='about:blank';
+  $('lock-screen').hidden=false;$('password').value='';$('status').textContent='';$('unlock-button').disabled=false;
+  document.title='2026 푸켓';$('password').focus();
+ }
+ frame.addEventListener('load',()=>{if(opened){$('lock-screen').hidden=true;frame.hidden=false;document.title='2026 푸켓 · 여행 계획';}});
+ window.addEventListener('message',event=>{if(event.source!==frame.contentWindow)return;if(event.data?.type==='phuket-trip-lock')lock();else if(opened&&event.data?.type==='trip-home')window.location.assign(new URL('../',window.location.href).href);});
+ $('unlock-form').addEventListener('submit',async event=>{
+  event.preventDefault();const version=++generation,password=$('password').value;
+  $('unlock-button').disabled=true;$('status').textContent='여행 계획을 여는 중…';
+  try{
+   if(!globalThis.crypto?.subtle||typeof DecompressionStream==='undefined')throw new Error('unsupported');
+   const material=await crypto.subtle.importKey('raw',new TextEncoder().encode(password),'PBKDF2',false,['deriveKey']);
+   const key=await crypto.subtle.deriveKey({name:'PBKDF2',hash:'SHA-256',salt:b64(payload.salt),iterations:payload.iterations},material,{name:'AES-GCM',length:256},false,['decrypt']);
+   const bytes=await crypto.subtle.decrypt({name:'AES-GCM',iv:b64(payload.iv)},key,b64(payload.cipher));
+   const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
+   const app=await new Response(stream).text();
+   if(version!==generation)return;
+   if(!app.startsWith('<!doctype html>'))throw new Error('format');
+   $('password').value='';$('status').textContent='';opened=true;frame.removeAttribute('src');frame.srcdoc=app;
+  }catch(error){
+   if(version!==generation)return;
+   opened=false;$('status').textContent=error.message==='unsupported'?'최신 Safari·Chrome에서 HTTPS 링크로 열어 주세요.':'비밀번호를 다시 확인해 주세요.';
+   $('password').select();
+  }finally{if(version===generation)$('unlock-button').disabled=false;}
+ });
+})();
+</script></body></html>
